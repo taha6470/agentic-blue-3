@@ -1,0 +1,9 @@
+data/
+logs/
+screenshots/
+temp/
+__pycache__/
+*.log
+*.db
+*.sqlite*
+
